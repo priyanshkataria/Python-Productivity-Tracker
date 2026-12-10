@@ -1,0 +1,14 @@
+Task_ID,Title,Category,Priority,Due_Date,Status,Hours_Spent
+101,Python Capstone Phase 1 Design,Academic,High,2026-12-02,Completed,3.5
+102,Linear Algebra Matrix Practice,Academic,Medium,2026-12-03,Completed,2.0
+103,Morning Gym and Cardio,Health,Medium,2026-12-04,Completed,1.5
+104,Python File Handling Lab,Academic,High,2026-12-05,Completed,4.0
+105,Update GitHub Portfolio README,Personal,Low,2026-12-06,Completed,1.0
+106,Data Science Pandas Assignment,Academic,High,2026-12-08,Completed,5.0
+107,Figma Wireframe Revision,Skill,Medium,2026-12-09,In Progress,2.5
+108,Prepare CSF Revision Notes,Academic,High,2026-12-10,Pending,0.0
+109,Monthly Budget Sheet Update,Finance,Low,2026-12-11,Pending,0.0
+110,Python Matplotlib Charts Module,Academic,High,2026-12-12,In Progress,3.0
+111,Evening Walk and Reading,Health,Low,2026-12-13,Completed,1.5
+112,Capstone Final Report PDF,Academic,High,2026-12-15,Pending,0.0
+113,wow,Personal,High,2090-09-09,Pending,124.0
